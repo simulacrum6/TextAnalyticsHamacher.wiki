@@ -5,5 +5,5 @@ In the following paragraphs, resulsts are evaluated in more depth.
 ##ZeroR Classification  
 
 
-#Naive Bayes
+##Naive Bayes
 

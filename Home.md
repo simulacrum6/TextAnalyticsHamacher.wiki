@@ -12,7 +12,7 @@ If you are interested, what exactly these measures are, click here [[coming soon
 [[Setup|Setup]]  
  + [[Run Configuration|Setup#run-configuration]]
  + [[Output|Setup#output]]   
-[[Evaluation|Evaluation]
+[[Evaluation|Evaluation]]  
 [[Code Explanation|]]  
 [[Project Report|Project-Report]]
 

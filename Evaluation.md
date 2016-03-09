@@ -46,11 +46,15 @@ For the calculation the majority class (0 / non-complex) is interpreted as posit
 ( **NOTE**: Lol, of course, these must be the negatives, I am looking to identify complex words. Recalculating later. )
 
 ![Confusion Matrix ZeroR](http://i.imgur.com/1r8cZRg.jpg)  
-
-Based on these, the following Measures can be calculated:  
 > Accuracy = 73,63%  
 Precision = 73,63% 
 Recall = 100%  
 F-Measure = 0,8481  
 
 #####Naive Bayes
+
+![Confusion Matrix Naive Bayes](http://i.imgur.com/uwIVZT4.jpg)  
+> Accuracy = 70,69%  
+Precision = 30,00% 
+Recall = 8,3%  
+F-Measure = 0,13  

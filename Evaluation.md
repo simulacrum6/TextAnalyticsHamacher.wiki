@@ -55,6 +55,6 @@ F-Measure = 0,8481
 
 ![Confusion Matrix Naive Bayes](http://i.imgur.com/uwIVZT4.jpg)  
 > Accuracy = 70,69%  
-Precision = 30,00% 
+Precision = 30,00%  
 Recall = 8,3%  
 F-Measure = 0,13  

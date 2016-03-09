@@ -5,19 +5,19 @@ The date used for the experiments were provided by SemEval and defined as follow
 
 
 Input files must be organised in the following way:  
-`Each INPUTFILE:    
+> Each INPUTFILE:     
 [Line1]  
 [Line2]  
-[...]  
+...   
 [LineN]    
 Each LINE in INPUTFILE  
-[Sentence][SPACE][.][TAB][Tokeninfo]    
+[Sentence] [SPACE] [.] [TAB] [Tokeninfo]    
 Each SENTENCE in LINE  
-[Word1][TAB][Word2][TAB][...][TAB][WordN]    
+[Word1] [TAB] [Word2] [TAB] ... [TAB] [WordN]    
 Each TOKENINFO in LINE  
-[TAB][WordX][TAB][Position(WordX)][TAB][Rating1][TAB][...][TAB][RatingM]  
+[TAB] [WordX] [TAB] [Position(WordX)] [TAB] [Rating1] [TAB] ... [TAB] [RatingM]  
 Each individual RATING must be either 1 or 0.  
-Each individual WORD must be a sequence of characters.   `
+Each individual WORD must be a sequence of characters.   
   
 Click [here](https://github.com/simulacrum6/TextAnalyticsHamacher/blob/master/de.unidue.langtech.teaching.pp.example/src/main/resources/inputfiles/cwi_training_allannotations.txt) to take a closer look at the data and its formatting convention.
 

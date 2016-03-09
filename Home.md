@@ -10,8 +10,8 @@ If you are interested, what exactly these measures are, click here [[coming soon
 ---
 ####Table of Contents
 [[Setup|Setup]]  
-Run Configurations
-Outputs   
+ + [[Run Configuration|Setup#run-configuration]]
+ + [[Output|Setup|#Output   
 Code Explanation  
 FAQ  
 

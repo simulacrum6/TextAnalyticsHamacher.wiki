@@ -9,7 +9,7 @@ If you are interested, what exactly these measures are, click here [[coming soon
 
 ---
 ####Table of Contents
-[[Setup|#setup]]  
+[[Setup|Setup]]  
 Run Configurations
 Outputs   
 Code Explanation  

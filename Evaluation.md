@@ -47,7 +47,7 @@ For the calculation the majority class (0 / non-complex) is interpreted as posit
 
 ![Confusion Matrix ZeroR](http://i.imgur.com/1r8cZRg.jpg)  
 > Accuracy = 73,60%  
-Precision = 0% 
+Precision = 0%   
 Recall = 0%  
 F-Measure = 0,0  
 

@@ -12,7 +12,7 @@ Output files are stored in the project folder under `../src/main/resources/exper
 Confusion matrices can be found in `../Output/<EXPERIMENT_TYPE>/<TIMESTAMP>/de.tudarmstadt.ukp.dkpro.lab/repository/`. The Last set of folders contains results of individual folds of the cross validation.  
 
 ######Class Coding
-+ **1** = Complex Word  
-+ **0** = Non-Complex Word
++ **1**: Complex Word  
++ **0**: Non-Complex Word
 
 **Note:** In order to run the project, you need to import it in **[Eclipse for Java Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr)**.

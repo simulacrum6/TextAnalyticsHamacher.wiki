@@ -8,7 +8,8 @@ Complexity and Stuff
 
 ---
 #####Table of Contents
-Setup & Run Configurations  
+Setup  
+  Run Configurations & Outputs   
 Code Explanation  
 FAQ  
 

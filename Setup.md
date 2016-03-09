@@ -1,8 +1,8 @@
 ###Run Configurations  
 
 The experiments are located in the project folder under `../src/main/java/experiments`. There are currently two experiments available:  
- + **ComplexityClassificationBaseline**: Uses the _Weka Engine's ZeroR (majority class) Classifier_ in a cross validation experiment.
- + **ComplexityClassification**: Uses the _Weka Engine's Naive Bayes Classifier_ in a cross validation experiment.   
+ + **ComplexityClassificationBaseline**: Uses the _Weka_ Engine's _ZeroR (majority class) Classifier_ in a cross validation experiment.
+ + **ComplexityClassification**: Uses the _Weka_ Engine's _Naive Bayes Classifier_ in a cross validation experiment.   
  
 The number of folds for these is set to 2 by default and can be adjusted, by changing the `NUM_FOLDS` value in the java file.
 

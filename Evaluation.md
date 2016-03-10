@@ -43,6 +43,15 @@ F-Measure = 0,0
 
 Metrics are slightly better for the Naive Bayes classifier. Recall, potentially the most important metric, is very low, though. 
 
-#####J48
+#####J48  
 
-#####Random Forest
+coming soon...
+
+#####Random Forest  
+coming soon...  
+
+***
+
+###Conclusions  
+
+coming soon...

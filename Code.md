@@ -6,7 +6,7 @@ This section is intended to clarify parts about the code, which the author consi
 
 
 
-#####ReaderLogicTest  
+#####ReaderLogicTest.java  
 
 Due to the aforementioned flaws of the rata reader, this class was used as a simple model of the file reader's buffering algorithm. It was used to help detecting the flaws in the readers' buffering algorithm and ultimately fix it.
 

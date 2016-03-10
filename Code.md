@@ -24,8 +24,8 @@
 + [Word Inflection Feature Extractor](https://github.com/dkpro/dkpro-tc/blob/master/dkpro-tc-features-readability/src/main/java/de/tudarmstadt/ukp/dkpro/tc/features/wordDifficulty/IsInflectedWordUFE.java)
 
 ###Resources  
-Frequency Distributions:  
-[5k Word Frequency](http://www.wordfrequency.info/), based on the [Corpus of Contemporary American English](http://corpus.byu.edu/coca/).  
+
+[5k Word Frequency](http://www.wordfrequency.info/)
 [SUBTL Word Frequency US](http://subtlexus.lexique.org/)
 
  

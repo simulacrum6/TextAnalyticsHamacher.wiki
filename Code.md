@@ -18,7 +18,7 @@ This component was only used to be able to quickly test the functionalities of d
 
 This component was used to get a console output for all annotators, before unit test were written for new annotators. It is not part of the experiments in any way.
 
-#####CharNGramAnnotator.java  
+######CharNGramAnnotator.java  
 
 It was originally intended to use this annotator as preprocessing for affix feature extraction. It became, however, obsolete, once DKPro TC was used.  
 

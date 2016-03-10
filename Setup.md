@@ -1,3 +1,9 @@
+###Setup & Requirements
+
+
+
+**Note:** In order to run the project, you need to import it in **[Eclipse for Java Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr)**.
+
 ###Run Configurations  
 
 The experiments are located in the project folder under `../src/main/java/experiments`. There are currently two experiments available:  
@@ -14,5 +20,3 @@ Confusion matrices can be found in `../Output/<EXPERIMENT_TYPE>/<TIMESTAMP>/de.t
 ######Label Coding
 + **1**: Complex Word  
 + **0**: Non-Complex Word
-
-**Note:** In order to run the project, you need to import it in **[Eclipse for Java Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr)**.

@@ -26,7 +26,7 @@ Both experiments used the same parameter space, to keep them comparable and only
 
 Regarding the number of folds, 2 seemed to yield best results. Every increase in folds lowered the quality of performance with diminishing returns.
  
-#####ZeroR Classification  
+#####ZeroR
 
 As mentionied before, the _ZeroR_ Algorithm has proven to be unuseful in complex word identification. This should come at no surprise, as complex words are less frequently used than non-complex ones. Moreover, no insights can be gained as to which factors influence word difficulty.  
 The results serve as a good example for the potentially misleading nature of classifiers' Accuracy Rating. Despite its acceptable accuracy, _ZeroR_ is entirely unsuited for complex word identification.  

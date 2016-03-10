@@ -22,7 +22,9 @@ Both experiments used the same parameter space, to keep them comparable and only
 > **ExperimentType**: Cross Validation  
 **Number of Folds**: 2  
 **Labeling Mode**: Single Label  
-**Feature Mode**: Unit 
+**Feature Mode**: Unit  
+I am looking to implement dedicated test sets, so Cross Validation will be no necessity. Time will tell.  
+Regarding the number of folds, 2 seemed to yield best results. Every increase in folds lowered the quality of performance with diminishing returns.
  
 #####ZeroR Classification  
 

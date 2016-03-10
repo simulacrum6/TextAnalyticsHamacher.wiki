@@ -40,13 +40,8 @@ F-Measure = 0,0
 
 #####Naive Bayes  
 
-> **Feature Extractors**: Word Length (in characters), Word Frequency (absolute occurences)
-> **Preprocessing**: Lemmatisation (StanfordLemmatizer)
-
 Metrics are slightly better for the Naive Bayes classifier. Recall, potentially the most important metric, is very low, though. 
 
-![Confusion Matrix Naive Bayes](http://i.imgur.com/uwIVZT4.jpg)  
-> Accuracy = 70,69%  
-Precision = 30,00%  
-Recall = 8,3%  
-F-Measure = 0,13  
+#####J48
+
+#####Random Forest

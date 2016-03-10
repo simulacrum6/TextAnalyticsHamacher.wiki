@@ -3,7 +3,7 @@
 There are no special requirements for this project. All necessary files are contained in the project itself. It can be run after importing the project in a _[Maven](https://maven.apache.org/)_ compatible IDE (e.g. [Eclipse for Java Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr) ) and selecting an experiment to run.  
 
 ####Project Structure  
-The project has two distinct parts. `../src/main/` contains all packages, classes and resources necessary to run **experiments**. (Experiments are classes, doing the actual Complex Word Identification.) `../src/test/` contains all unit test and various other testing classes for this project.  
+The project has two distinct parts. `../src/main/` contains all packages, classes and resources necessary to run experiments. (Experiments are classes, doing the actual Complex Word Identification.) `../src/test/` contains all unit test and various other testing classes for this project.  
  
 ###Run Configurations  
 

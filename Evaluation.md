@@ -20,9 +20,9 @@ Both experiments used the same parameter space, to keep them comparable and only
 > **ExperimentType**: Cross Validation  
 **Number of Folds**: 2  
 **Labeling Mode**: Single Label  
-**Feature Mode**: Unit  
+**Feature Mode**: Unit    
 >   
-> **Mandatory Preprocessing**: Tokenisation, Lemmatisation, POSTagging, (lookup based) Frequency Tagging
+> **Mandatory Preprocessing**: Tokenisation, Lemmatisation, POSTagging, (lookup based) Frequency Tagging  
 > **Features Extracted**: Word Length (in characters), POS, Character NGrams (min:2, max:4), origin Language(Latin), Inflection
 
 Regarding the number of folds, 2 seemed to yield best results. Every increase in folds lowered the quality of performance with diminishing returns.

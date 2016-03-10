@@ -2,19 +2,19 @@
 
 This section is intended to clarify parts about the code, which the author considers to be potentially confusing or not immerdiately apparent at first glance.
 
-#####File Reader (ReaderTrain.java)  
+######File Reader (ReaderTrain.java)  
 
 
 
-#####ReaderLogicTest.java  
+######ReaderLogicTest.java  
 
 Due to the aforementioned flaws of the rata reader, this class was used as a simple model of the file reader's buffering algorithm. It was used to help detecting the flaws in the readers' buffering algorithm and ultimately fix it.
 
-#####TestPipeline.java  
+######TestPipeline.java  
 
 This component was only used to be able to quickly test the functionalities of different Annotators. It is not part of the experiments in any way.  
 
-#####PlayGround.java  
+######PlayGround.java  
 
 This component was used to get a console output for all annotators, before unit test were written for new annotators. It is not part of the experiments in any way.
 
@@ -22,12 +22,9 @@ This component was used to get a console output for all annotators, before unit 
 
 It was originally intended to use this annotator as preprocessing for affix feature extraction. It became, however, obsolete, once DKPro TC was used.  
 
-#####SyllableCountAnnotator.java  
+######SyllableCountAnnotator.java  
 
-Another annotator that became obsolete. Primarily due to its poor performance in identifying the correct number of syllables in a word.
-
-
-Part of the experiments
+Another annotator that became obsolete. Primarily due to its poor performance in identifying the correct number of syllables in a word.  
 
 ***  
 

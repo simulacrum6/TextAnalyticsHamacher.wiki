@@ -13,9 +13,8 @@
 
 ####Preprocessing 
 
-+ _[StanfordLemmatiser](https://github.com/dkpro/dkpro-core/blob/master/dkpro-core-stanfordnlp-gpl/src/main/java/de/tudarmstadt/ukp/dkpro/core/stanfordnlp/StanfordPosTagger.java)  
-+ _[StanfordPosTagger](https://github.com/dkpro/dkpro-core/blob/master/dkpro-core-stanfordnlp-gpl/src/main/java/de/tudarmstadt/ukp/dkpro/core/stanfordnlp/StanfordPosTagger.java)_
-
++ [StanfordLemmatiser](https://github.com/dkpro/dkpro-core/blob/master/dkpro-core-stanfordnlp-gpl/src/main/java/de/tudarmstadt/ukp/dkpro/core/stanfordnlp/StanfordPosTagger.java)    
++ [StanfordPosTagger](https://github.com/dkpro/dkpro-core/blob/master/dkpro-core-stanfordnlp-gpl/src/main/java/de/tudarmstadt/ukp/dkpro/core/stanfordnlp/StanfordPosTagger.java)  
 ####Feature Extraction
 
 + [Number of Characters Feature Extractor](https://github.com/dkpro/dkpro-tc/blob/master/dkpro-tc-features/src/main/java/de/tudarmstadt/ukp/dkpro/tc/features/length/NrOfCharsUFE.java)
@@ -25,7 +24,7 @@
 
 ###Resources  
 
-[5k Word Frequency](http://www.wordfrequency.info/)
-[SUBTL Word Frequency US](http://subtlexus.lexique.org/)
++ [5k Word Frequency](http://www.wordfrequency.info/)  
++ [SUBTL Word Frequency US](http://subtlexus.lexique.org/)
 
  

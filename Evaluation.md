@@ -18,7 +18,6 @@ Generally speaking, classification performance is rather poor.
 ####Experiment Setup  
 Both experiments used the same parameter space, to keep them comparable and only differed in the classifier used. The following parameters were used:  
 > **ExperimentType**: Cross Validation  
-**Number of Folds**: 2  
 **Labeling Mode**: Single Label  
 **Feature Mode**: Unit    
 >   

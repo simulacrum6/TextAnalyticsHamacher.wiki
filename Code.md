@@ -12,7 +12,7 @@ Due to the aforementioned flaws of the rata reader, this class was used as a sim
 
 ######TestPipeline.java  
 
-This component was only used to be able to quickly test the functionalities of different Annotators. It is not part of the experiments in any way.  
+This component was only used to enable quick testing of different annotators functionalities. It is not part of the experiments in any way.  
 
 ######PlayGround.java  
 

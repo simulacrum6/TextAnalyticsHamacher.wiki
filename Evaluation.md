@@ -25,7 +25,7 @@ Both experiments used the same parameter space, to keep them comparable and only
 > **Features Extracted**: Word Length (in characters), POS, Character NGrams (min:2, max:4), origin Language(Latin), Inflection
 
 
-More details on the algorithms can be found in the [Code|Code] Section.  
+More details on the algorithms can be found in the [[Code]|[Code]] Section.  
 Regarding the number of folds, 2 seemed to yield best results. Every increase in folds lowered the quality of performance with diminishing returns.
  
 #####ZeroR

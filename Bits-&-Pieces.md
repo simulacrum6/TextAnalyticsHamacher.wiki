@@ -5,3 +5,5 @@ LuceneCharacterNGram not working?
 SNAPSHOT tc
 
 State of the Reader: Slightly flawed
+
+Other Classifiers?

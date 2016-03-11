@@ -5,60 +5,10 @@ This section is intended to clarify parts about the code, which the author consi
 ######ReaderTrain.java (Reader)  
 
 In the data format provided by the SemEval, each line contains a sentence and (appended) information which word of that sentence was rated and what the outcome of that rating was. One sentence usually occurs in multiple lines, since multiple words in each sentence were rated.  
-The reader aggregates all rated instances occuring in a single sentence under the same jCas in a line by line fashion. To achieve this, the reader's `hasNext()` method has two distinct functions:
+The reader aggregates all rated instances occuring in a single sentence under the same jCas in a line by line fashion. To achieve this, the reader's `hasNext()` method has two distinct functions:  
 1. Determining, whether the current line is the last of the file.  
- 
-     boolean hasnext = currentLine < lines.size();  
-
 2. Extract the rating information from lines, until the following line starts with a different sentence. 
-   
-     if (hasnext) 
-     {        	
-        	documentText = getCurrentSentence();
-        	
-        	temp_goldAnnotation_words = new ArrayList<String>();
-            temp_goldAnnotation_positions = new ArrayList<Integer>();
-            temp_goldAnnotation_complexity = new ArrayList<Integer>();
-            temp_goldAnnotation_complexityRatingSums = new ArrayList<Integer>();
-
-            // Extract Gold Annotations until the next line contains a different sentence or EndOfFile is reached
-        	while ( currentLine < lines.size() ) 
-        	{
-        		String[] annotationInfo = getAnnotationParts(currentLine);
-        			// annotationInfo[0]: Rated Word
-        			// annotationInfo[1]: Position of word in sentence
-        			// annotationInfo[n]: Complexity Rating by Person[n]. n >=2
-        	
-                if (annotationInfo.length < 3) {
-                    throw new IOException("Wrong Tokeninfo format: " + getAnnotationParts(currentLine));
-                }
-                
-                // Sum complexity ratings for current word
-                int complexityRatingSum = 0;   
-                for (int i = 2; i < annotationInfo.length; i++) 
-                {
-                	if (annotationInfo[i].equals("1")) {
-                		complexityRatingSum ++;
-                	}
-                }
-                
-                // Add information to buffer
-                temp_goldAnnotation_words.add(annotationInfo[0]);
-                temp_goldAnnotation_positions.add( Integer.parseInt( annotationInfo[1] ) );
-                temp_goldAnnotation_complexityRatingSums.add(complexityRatingSum);
-                temp_goldAnnotation_complexity.add( (complexityRatingSum > 0) ? 1 : 0 );
-                
-                // Checks if End Of Line List is reached. Otherwise loop is ended to prevent ArrayOutOfBoundsException
-                if( !(currentLine+1 < lines.size()) ){
-                	break;
-                // Checks if next sentence is different from current sentence. loop ends, if so.
-                } else if(!documentText.equals( getSentence(currentLine+1))){
-                	break;
-                } else {
-                	// Loop continues on next line
-                	currentLine ++;
-                }
-        }
+Afterwards, the jCas is constructed in the getNext() method, attaching the Rating Information to the corresponding segment of the sentence.  
 
 ######ReaderTrainTest.java
 
@@ -87,11 +37,11 @@ Another annotator that became obsolete. Primarily due to its poor performance in
 
 ***  
 
-#Third Party Resources used in the Project
+#Third Party Resources used in the Project  
+In the following paragraphs, frameworks and resources used in the project are listed.
 
 ###Frameworks
 
-+ _[Apache Uima](https://uima.apache.org/)_
 + _[DKPro Core](https://dkpro.github.io/dkpro-core/)_
 + _[DKPro Lab](https://dkpro.github.io/dkpro-lab/)_
 + _[DKPro TC](https://dkpro.github.io/dkpro-tc/)_

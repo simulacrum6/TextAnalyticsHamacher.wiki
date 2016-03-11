@@ -6,8 +6,10 @@ This section is intended to clarify parts about the code, which the author consi
 
 In the data format provided by the SemEval, each line contains a sentence and (appended) information which word of that sentence was rated and what the outcome of that rating was. One sentence usually occurs in multiple lines, since multiple words in each sentence were rated.  
 The reader aggregates all rated instances occuring in a single sentence under the same jCas in a line by line fashion. To achieve this, the reader's `hasNext()` method has two distinct functions:  
-1. Determining, whether the current line is the last of the file.  
-2. Extract the rating information from lines, until the following line starts with a different sentence. 
+
+ 1. Determining, whether the current line is the last of the file.
+ 2. Extract the rating information from lines, until the following line starts with a different sentence.  
+
 Afterwards, the jCas is constructed in the getNext() method, attaching the Rating Information to the corresponding segment of the sentence.  
 
 ######ReaderTrainTest.java

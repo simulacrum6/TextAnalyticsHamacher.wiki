@@ -8,7 +8,7 @@ coming soon...
 
 ######ReaderTrainTest.java
 
-For some reason, it appears that CAS objects, generated in this Unit Test do only contain a single instance of each Gold Annotation, instead of the entire list.
+For some reason, it appears that CAS objects, generated in this Unit Test do only contain a single instance of each Gold Annotation, instead of the entire list.  
 Checking the output in a TestPipeline (see below), suggests that the Gold Annotation Process is working as intended. A simple run of the TestPipeline shows this.  
 
 ######ReaderLogicTest.java  
@@ -33,7 +33,7 @@ Another annotator that became obsolete. Primarily due to its poor performance in
 
 ***  
 
-#Third Party Resources
+#Third Party Resources used in the Project
 
 ###Frameworks
 
@@ -48,7 +48,8 @@ Another annotator that became obsolete. Primarily due to its poor performance in
 
 + [StanfordLemmatiser](https://github.com/dkpro/dkpro-core/blob/master/dkpro-core-stanfordnlp-gpl/src/main/java/de/tudarmstadt/ukp/dkpro/core/stanfordnlp/StanfordPosTagger.java)
 + [StanfordPosTagger](https://github.com/dkpro/dkpro-core/blob/master/dkpro-core-stanfordnlp-gpl/src/main/java/de/tudarmstadt/ukp/dkpro/core/stanfordnlp/StanfordPosTagger.java)  
-####Feature Extraction
+
+####Feature Extraction  
 
 + [Number of Characters Feature Extractor](https://github.com/dkpro/dkpro-tc/blob/master/dkpro-tc-features/src/main/java/de/tudarmstadt/ukp/dkpro/tc/features/length/NrOfCharsUFE.java)
 + [Lucene Character NGram Feature Extractor](https://github.com/dkpro/dkpro-tc/blob/master/dkpro-tc-features-ngram/src/main/java/de/tudarmstadt/ukp/dkpro/tc/features/ngram/LuceneCharacterNGramUFE.java)
@@ -59,5 +60,3 @@ Another annotator that became obsolete. Primarily due to its poor performance in
 
 + [5k Word Frequency List](http://www.wordfrequency.info/)
 + [SUBTLEX US Word Frequency List](http://subtlexus.lexique.org/)
-
- 

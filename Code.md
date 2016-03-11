@@ -1,4 +1,4 @@
-##Comments on the code  
+#Comments on the code  
 
 This section is intended to clarify parts about the code, which the author considers to be potentially confusing or not immerdiately apparent at first glance.
 
@@ -33,7 +33,7 @@ Another annotator that became obsolete. Primarily due to its poor performance in
 
 ***  
 
-##Third Party Resources
+#Third Party Resources
 
 ###Frameworks
 

@@ -2,13 +2,18 @@
 
 This section is intended to clarify parts about the code, which the author considers to be potentially confusing or not immerdiately apparent at first glance.
 
-######File Reader (ReaderTrain.java)  
+######ReaderTrain.java (Reader)  
 
 coming soon...
 
+######ReaderTrainTest.java
+
+For some reason, it appears that CAS objects, generated in this Unit Test do only contain a single instance of each Gold Annotation, instead of the entire list.
+Checking the output in a TestPipeline (see below), suggests that the Gold Annotation Process is working as intended. A simple run of the TestPipeline shows this.  
+
 ######ReaderLogicTest.java  
 
-Due to the aforementioned flaws of the rata reader, this class was used as a simple model of the file reader's buffering algorithm. It was used to help detecting the flaws in the readers' buffering algorithm and ultimately fix it.
+Due to the aforementioned flaws of the data reader, this class was used as a simple model of the file reader's buffering algorithm. It was used to help detecting the flaws in the readers' buffering algorithm and ultimately fix it.  
 
 ######TestPipeline.java  
 

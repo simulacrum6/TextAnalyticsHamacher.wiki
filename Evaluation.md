@@ -1,14 +1,16 @@
 ##Data  
 
 The date used for the experiments were provided by SemEval and defined as follows:  
-> The training set will be composed of 2,237 instances [...] [It] is composed by the judgments of 20 distinct annotators over a set of 200 sentences. [...]  In the training set, a word is considered to be complex if at least one of the 20 annotators judged them so. [[src](http://alt.qcri.org/semeval2016/task11/index.php?id=participate)]
+> Participants will be presented with a training and a test set. The training set will be composed of 2,237 instances, and the test set of 88,221. The data was collected through a survey, in which 400 annotators were presented with several sentences and asked to select which ones they did not understand the meaning of. The training set is composed by the judgments of 20 distinct annotators over a set of 200 sentences, while the test set is composed by the judgments made over 9,000 sentences by only one annotator. In the training set, a word is considered to be complex if at least one of the 20 annotators judged them so.  [[src](http://alt.qcri.org/semeval2016/task11/index.php?id=participate)]
 
-Click [here](https://github.com/simulacrum6/TextAnalyticsHamacher/blob/master/de.unidue.langtech.teaching.pp.example/src/main/resources/inputfiles/cwi_training_allannotations.txt) to take a closer look at the data and its formatting convention.
+Take a look at the SemEval's readme or click [here](https://github.com/simulacrum6/TextAnalyticsHamacher/blob/master/de.unidue.langtech.teaching.pp.example/src/main/resources/inputfiles/cwi_training_allannotations.txt) for more information on the data and its formatting convention.  
+
+In this project both datasets were used in cross validation experiments. The smaller training data were used to determine the quality of different features and classifiers quickly, before checking these findings on the annotated test data.
 
 
 ***
 
-##Performance  
+##Classification Performance  
 To evaluate the tools's performance, the measures Accuracy, Precision & Recall and F-Measure were calculated on different configurations. In the following, evaluation results will be summarised. The actual data can be accesssed [here](https://onedrive.live.com/redir?resid=972762A705C2340C!61988&authkey=!AEURQ_azk0TaL-k&ithint=file%2cxlsx).  
 
 Generally speaking, classification performance is rather poor.  

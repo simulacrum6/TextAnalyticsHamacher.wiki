@@ -61,3 +61,7 @@ _ (The decision to use DKPro TC was made halfway into the project, when some cus
 The results show that this project is nothing more than a first step in the right direction. There is still a long way to go, in Complex Word Identification. The main merit of this project for the author is a more advanced understanding of and heightened interested in Computational Linguistics. This project can be used as a basis for future experiments in the field of Natural Language Processing.
 
 [[back to navigation|Home#table-of-contents]]
+
+----
+
+Contact: marius.hamacher@stud.uni-due.de

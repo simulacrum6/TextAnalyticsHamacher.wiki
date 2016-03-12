@@ -3,10 +3,11 @@
 NLP, Word Difficulty, Complex Words, DKPro  
 
 ##About
-The aim of this Project is to write a tool, capable of identifying **Complex Words** as defined in [SemEval2016 Task 11](http://alt.qcri.org/semeval2016/task11/). A Complex Word is any word causing the reader trouble, when he is reading it.  
-Partly due to the subjective nature of a word's perceived complexity, constituent factors of complex words are still relatively unknown. In this project a couple of potential measures for complexity were thus freely generated, based on the author's intuition.  
-If you are interested, what exactly these measures are, click here [[coming soon|]];
+The aim of this Project is to write a tool, capable of identifying **Complex Words** as defined in [SemEval2016 Task 11](http://alt.qcri.org/semeval2016/task11/).  
 
+> Complex Word Identification consists in determining which words in a given sentence can challenge the readers of a certain target audience. The goal of the proposed Complex Word Identification shared task is to provide a framework for the evaluation of methods for this first step in a Lexical Simplification pipeline.  
+
+In order to achieve this, potential measures (see the [concept]() section for more details on those) that could influence word difficulty were generated from intuition.  These measures were then tested using a tool, developed with the aid of different Frameworks of the [_DKPro_ Family](https://dkpro.github.io/).  
 
 ---
 ####Table of Contents
@@ -24,17 +25,18 @@ If you are interested, what exactly these measures are, click here [[coming soon
  + [[Future Outlook|Project-Report#outlook]]
 
 -----
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.  
 
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.  
-
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.  
 
 ###Discussion  
 
 #######Future Improvements  
 
-coming soon...
+There are three main areas, which could be improved significantly in the future. Chief amongst them the Project's **Theoretical Foundation**, **Methods for Complex Word Identification** and (self written) **Code**.  
+
++ More Research (SLA, Linguistics, LA in children, ML, similar projects & best practices) -> Better complexity prediction
++ Realise all original Measures (Context& Ambiguity missing)
++ Appropriate Classifiers / Regression Models, what are differences, which are good for tasks like this?
++ Change specific preprocessing to feature extraction. Improves performance significantly. (Selection of individual Annotations hampers performance.)
 
 ###Outlook  
 

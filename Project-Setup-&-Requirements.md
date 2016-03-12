@@ -10,7 +10,7 @@ The project has two distinct parts. `../src/main/` contains all packages, classe
 Experiments are located in the project folder under **`../src/main/java/de/unidue/langtech/pp/experiments`**. There are currently 5 preconfigured experiments available:  
  + **Complexity_ZeroR_CV**: Uses the _Weka_ Engine's _ZeroR (majority class) Classifier_ in a cross validation experiment.
  + **Complexity_Bayesline_CV**: Uses the _Weka_ Engine's _Naive Bayes Classifier_ in a cross validation experiment. 
- + **Complexity_J48_CV**: Uses the _Weka_ Engine's _J48 Decision Tree Classifier_ in a cross validation experiment.
+ + **Complexity_J48_CV**: Uses the _Weka_ Engine's _J48 (C4.5) Decision Tree Classifier_ in a cross validation experiment.
  + **Complexity_RandomForest_CV**: Uses the _Weka_ Engine's _RandomForest Classifier_ in a cross validation experiment.
  + **Complexity_Comparison_CV**: Uses all of the aforementioned _Weka Classifiers_ (except _ZeroR_) in a cross validation experiment.  
  

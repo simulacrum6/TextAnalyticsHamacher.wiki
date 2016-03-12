@@ -37,6 +37,10 @@ It was originally intended to use this annotator as preprocessing for affix feat
 
 Another annotator that became obsolete. Primarily due to its poor performance in identifying the correct number of syllables in a word.  
 
+######de.unidue.langtech.testing.pp.misc
+
+This package contains various classes, which were either used for informal tests or became obsolete during the evolution of the project. These are not considered to be integral part of the project.
+
 ***  
 
 #Third Party Resources used in the Project  

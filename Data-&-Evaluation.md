@@ -86,7 +86,7 @@ While having the weakest overall performance on the small dataset (F-Measure: 0,
 > Recall: 36,69%  
 > F-Measure: 0,424  
 >  
-> **Large Corpus** (n = 84090)    
+> **Large Corpus** (n = 84090)      
 > Accuracy: 94,95%  
 > Precision: 43,56%  
 > Recall: 10,16%  

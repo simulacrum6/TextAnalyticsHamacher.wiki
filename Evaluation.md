@@ -45,17 +45,45 @@ F-Measure = 0,0
 
 #####Naive Bayes  
 
-Metrics are slightly better for the Naive Bayes classifier. Recall, potentially the most important metric, is very low, though. 
+Metrics are slightly better for the Naive Bayes classifier. Of all the classifiers, its recall value was the highest (65,01%). It was the only classifier, to actually overestimate the number of complex words, making it the best choice, when trying to find all complex words in a difficult text. Amongst these, there will be, however an overwhelming majority of non-complex words, due to its low precision (13% on the large corpus).
 
+> **Small Corpus**(n = 2044) 
+> Accuracy: 54,72%  
+> Precision: 37,47%  
+> Recall: 65,01%  
+> F-Measure: 47,54%  
+>  
+> **Large Corpus** (n = 84090)  
+> Accuracy: 86,22%  
+> Precision: 13,00%  
+> Recall: 34,13%  
+> F-Measure: 0,188  
+
+(Runtime on large corpus: ~15 Minutes)
+  
 #####J48  
 
-coming soon...
+The J48 Decision Tree produced the best overall results (F-Measure: 0,501 on the small Corpus). Its runtime is, however, significantly higher than that of Naive Bayes. Especially on the Large corpus, this was a problem, as a single could take multiple hours. Its Precision on the large corpus was surprisingly high (43,56%), compared to the other metrics.
+
+> **Small Corpus**(n = 2044) 
+> Accuracy: 54,72%  
+> Precision: 37,47%  
+> Recall: 65,01%  
+> F-Measure: 47,54%  
+>  
+> **Large Corpus** (n = 84090)  
+> Accuracy: 94,95%  
+> Precision: 43,56%  
+> Recall: 10,16%  
+> F-Measure: 0,165  
 
 #####Random Forest  
 coming soon...  
+
+(Runtime on large corpus: ~70 Minutes)  
 
 ***
 
 ###Conclusions  
 
-coming soon...
+As mentioned before, overall performance was extremely poor on the large corpus, which would imply, that no safe conclusions can be drawn, if the examined features are actually useful predictors for word difficulty. 

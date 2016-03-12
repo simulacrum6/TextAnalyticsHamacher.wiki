@@ -15,7 +15,7 @@ In order to achieve this, potential measures (see the [concept]() section for mo
 
 The following conjectures were used as a foundation for the project:
 
-+ **Familiarity**: If people are unfamiliar with a word, they might rate is as more complex than a word they know. The familiarity was estimated by a word's frequency of usage. Frequency Counts were mainly retrieved from a list of the 5000 most common words in the english language[[src]](http://www.wordfrequency.info/free.asp).   
++ **Familiarity**: If people are unfamiliar with a word, they might rate is as more complex than a word they know. The familiarity was estimated by a word's frequency of usage. Frequency Counts were mainly retrieved from a list of the 5000 most common words in the english language [src](http://www.wordfrequency.info/free.asp).   
  
 + **Word Length**: The longer a word is, the more likely it may be complex. Word length was measured in characters per word. (Syllables per word were also considered, but due to the inconsistent results of the Syllable Count Annotator, Syllables were disregarded later on).  
 

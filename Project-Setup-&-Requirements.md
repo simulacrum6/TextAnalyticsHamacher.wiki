@@ -3,7 +3,7 @@
 There are no special requirements for this project. All necessary files are contained in the project itself. It can be run after importing the project in a _[Maven](https://maven.apache.org/)_ compatible IDE (e.g. [Eclipse for Java Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr) ) and selecting an experiment to run.  
 
 ####Project Structure  
-The project has two distinct parts. `../src/main/` contains all packages, classes and resources necessary to run experiments. (Experiments are classes, doing the actual Complex Word Identification.) `../src/test/` contains all unit test and various other testing classes for this project.  
+The project has two distinct parts. **`../src/main/`** contains all packages, classes and resources necessary to run experiments. (Experiments are classes, doing the actual Complex Word Identification.) **`../src/test/`** contains all unit test and various other testing classes for this project.  
  
 ###Run Configurations  
 
@@ -14,7 +14,7 @@ Experiments are located in the project folder under **`../src/main/java/de/unidu
  + **Complexity_RandomForest_CV**: Uses the _Weka_ Engine's _RandomForest Classifier_ in a cross validation experiment.
  + **Complexity_Comparison_CV**: Uses all of the aforementioned _Weka Classifiers_ (except _ZeroR_) in a cross validation experiment.  
  
-The **number of folds** for these is set to 10 by default and can be adjusted, by changing the `NUM_FOLDS` value in the java file. The **`CORPUS_FILEPATH_TRAIN`** is set to `CORPUS_SMALL` by default and can be changed to `CORPUS_LARGE`.   
+The **number of folds** for these is set to 10 by default and can be adjusted, by changing the `NUM_FOLDS` value in the java file. The **`CORPUS_FILEPATH_TRAIN`** is set to **`CORPUS_SMALL`** by default and can be changed to **`CORPUS_LARGE`**.   
 For more advanced customisation options, please refer to the [DKPro TC User Guide]( https://zoidberg.ukp.informatik.tu-darmstadt.de/jenkins/job/DKPro%20TC%20Documentation%20(GitHub)/de.tudarmstadt.ukp.dkpro.tc%24dkpro-tc-doc/doclinks/1/).  
 
 ###Output  

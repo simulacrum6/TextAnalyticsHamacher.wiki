@@ -80,7 +80,7 @@ The J48 Algorithm produced the best overall results (F-Measure: 0,501 on the sma
 
 While having the weakest overall performance on the small dataset (F-Measure: 0,424), the Random Forest Decision Tree Algorithm actually has the best F-Measure on the large Dataset ( F-Measure: 0,213 ). Even though the performance on large corpora is still rather poor, the Random Forest algorithm is the most promising candidate in terms of performance/runtime ratio.
 
-> **Small Corpus**(n = 2044) 
+> **Small Corpus**(n = 2044)   
 > Accuracy: 68,57%  
 > Precision: 50,29%  
 > Recall: 36,69%  

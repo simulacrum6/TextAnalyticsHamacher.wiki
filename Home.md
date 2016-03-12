@@ -9,28 +9,25 @@ The aim of this Project is to write a tool, capable of identifying **Complex Wor
 
 In order to achieve this, potential measures (see the [concept]() section for more details on those) that could influence word difficulty were generated from intuition.  These measures were then tested using a tool, developed with the aid of different Frameworks of the [_DKPro_ Family](https://dkpro.github.io/).  
 
----
-####Table of Contents
-[[Setup|Setup]]  
- + [[Run Configuration|Setup#run-configuration]]
- + [[Output|Setup#output]]  
- 
-[[Evaluation|Evaluation]]  
+----  
 
-[[Code Commentary & Resource Listing|Code]]
-
------
 ##General Approach  
 
 The following conjectures were used as a foundation for the project:
 
-+ **Familiarity**: If people are unfamiliar with a word, they might rate is as more complex than a word they know. The familiarity was estimated by a word's frequency of usage. Frequency Counts were mainly retrieved from a list of the 5000 most common words in the english language[[src]](http://www.wordfrequency.info/free.asp).  
-+ **Word Length**: The longer a word is, the more likely it may be complex. Word length was measured in characters per word. (Syllables per word were also considered, but due to the inconsistent results of the Syllable Count Annotator, Syllables were disregarded later on).
-+ **Etymological Background**: Words with their roots in other language famillies were suspected to be more likely higher in complexity (,e.g. Apotheosis, Greek). This was testd indirectly by using character ngrams. If etymology is a determining factor for word difficulty, ngrams exclusive to other language families should be good predictors for the word difficulty.
-+ **Compund Word**: Coumpound words could potentially be more complex than non-compund words. Unfortunately, this aspect was not tested in this project. 
-+ **Ambiguity**: The more meanings a word has, the more likely, it might challenge readers. Unfortunately, this aspect was not tested in this project. 
-+ **Context**: The words surrounding a given word can alter its meaning and might contribute to the difficulty of the word. Unfortunately, this aspect was not tested in this project. 
-+ **Affixes**: Certain pre- and suffixes occur only in certain fields (i.e. Medicine) and might challenge a reader. THis aspect was examined, by looking at character n-grams for each word.
++ **Familiarity**: If people are unfamiliar with a word, they might rate is as more complex than a word they know. The familiarity was estimated by a word's frequency of usage. Frequency Counts were mainly retrieved from a list of the 5000 most common words in the english language[[src]](http://www.wordfrequency.info/free.asp).   
+ 
++ **Word Length**: The longer a word is, the more likely it may be complex. Word length was measured in characters per word. (Syllables per word were also considered, but due to the inconsistent results of the Syllable Count Annotator, Syllables were disregarded later on).  
+
++ **Etymological Background**: Words with their roots in other language famillies were suspected to be more likely higher in complexity (,e.g. Apotheosis, Greek). This was testd indirectly by using character ngrams. If etymology is a determining factor for word difficulty, ngrams exclusive to other language families should be good predictors for the word difficulty.  
+
++ **Compund Word**: Coumpound words could potentially be more complex than non-compund words. Unfortunately, this aspect was not tested in this project.   
+
++ **Ambiguity**: The more meanings a word has, the more likely, it might challenge readers. Unfortunately, this aspect was not tested in this project.  
+
++ **Context**: The words surrounding a given word can alter its meaning and might contribute to the difficulty of the word. Unfortunately, this aspect was not tested in this project.  
+
++ **Affixes**: Certain pre- and suffixes occur only in certain fields (i.e. Medicine) and might challenge a reader. THis aspect was examined, by looking at character n-grams for each word.  
 
 These assumptions were generated mostly by using intuition and are not founded in empirical findings or language theory.
 

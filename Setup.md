@@ -14,11 +14,12 @@ Experiments are located in the project folder under [`../src/main/java/de/unidue
  + **Complexity_RandomForest_CV**: Uses the _Weka_ Engine's _RandomForest Classifier_ in a cross validation experiment.
  + **Complexity_Comparison_CV**: Uses all of the aforementioned _Weka Classifiers_ (except _ZeroR_) in a cross validation experiment.  
  
-The number of folds for these is set to 2 by default and can be adjusted, by changing the `NUM_FOLDS` value in the java file. For more advanced customisation options, please refer to the [DKPro TC User Guide]( https://zoidberg.ukp.informatik.tu-darmstadt.de/jenkins/job/DKPro%20TC%20Documentation%20(GitHub)/de.tudarmstadt.ukp.dkpro.tc%24dkpro-tc-doc/doclinks/1/).  
+The **number of folds** for these is set to 10 by default and can be adjusted, by changing the `NUM_FOLDS` value in the java file. The **`CORPUS_FILEPATH_TRAIN`** is set to `CORPUS_SMALL` by default and can be changed to `CORPUS_LARGE`.   
+For more advanced customisation options, please refer to the [DKPro TC User Guide]( https://zoidberg.ukp.informatik.tu-darmstadt.de/jenkins/job/DKPro%20TC%20Documentation%20(GitHub)/de.tudarmstadt.ukp.dkpro.tc%24dkpro-tc-doc/doclinks/1/).  
 
 ###Output  
 
-Output files are stored in the project folder under [`../src/main/resources/output/`](). Each experiment has its own subfolder and generates a report for every run, located in subfolders, named with corresponding timestamps of the run.  
+Output files are stored in the project folder under `../src/main/resources/output/`. Each experiment has its own subfolder and generates a report for every run, located in subfolders, named by corresponding timestamps of the run.  
 
 ######Label Coding
 + **1**: Complex Word  

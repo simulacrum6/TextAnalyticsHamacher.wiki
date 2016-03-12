@@ -93,9 +93,3 @@ While having the weakest overall performance on the small dataset (F-Measure: 0,
 > F-Measure: 0,213 
 
 (Runtime on large corpus: ~70 Minutes)  
-
-***
-
-###Conclusions  
-
-As mentioned before, overall performance was extremely poor on the large corpus, which would imply, that no safe conclusions can be drawn, as to whether or not the examined features are actually useful predictors for word difficulty. (Or rather it is to be assumed that they are not).  

@@ -7,7 +7,7 @@ The project has two distinct parts. `../src/main/` contains all packages, classe
  
 ###Run Configurations  
 
-Experiments are located in the project folder under [`../src/main/java/de/unidue/langtech/pp/experiments`](). There are currently 5 preconfigured experiments available:  
+Experiments are located in the project folder under **`../src/main/java/de/unidue/langtech/pp/experiments`**. There are currently 5 preconfigured experiments available:  
  + **Complexity_ZeroR_CV**: Uses the _Weka_ Engine's _ZeroR (majority class) Classifier_ in a cross validation experiment.
  + **Complexity_Bayesline_CV**: Uses the _Weka_ Engine's _Naive Bayes Classifier_ in a cross validation experiment. 
  + **Complexity_J48_CV**: Uses the _Weka_ Engine's _J48 Decision Tree Classifier_ in a cross validation experiment.
@@ -19,7 +19,7 @@ For more advanced customisation options, please refer to the [DKPro TC User Guid
 
 ###Output  
 
-Output files are stored in the project folder under `../src/main/resources/output/`. Each experiment has its own subfolder and generates a report for every run, located in subfolders, named by corresponding timestamps of the run.  
+Output files are stored in the project folder under **`../src/main/resources/output/`**. Each experiment has its own subfolder and generates a report for every run, located in subfolders, named by corresponding timestamps of the run.  
 
 ######Label Coding
 + **1**: Complex Word  

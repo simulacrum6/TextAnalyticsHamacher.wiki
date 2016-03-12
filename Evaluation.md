@@ -26,7 +26,7 @@ Both experiments used the same parameter space, to keep them comparable and only
 **Feature Mode**: Unit    
 >   
 > **Mandatory Preprocessing**: Tokenisation, Lemmatisation, POSTagging, (lookup based) Frequency Tagging  
-> **Features Extracted**: Word Length (in characters), POS, Character NGrams (min:2, max:4), origin Language(Latin), Inflection
+> **Features Extracted**: Word Length (in characters), POS, Character NGrams (min:2, max:4)
 
 
 More details on the algorithms can be found in the [[Code]|Code]] Section.  
@@ -69,7 +69,7 @@ The J48 Decision Tree produced the best overall results (F-Measure: 0,501 on the
 > Accuracy: 54,72%  
 > Precision: 37,47%  
 > Recall: 65,01%  
-> F-Measure: 47,54%  
+> F-Measure: 0,500  
 >  
 > **Large Corpus** (n = 84090)  
 > Accuracy: 94,95%  
@@ -77,8 +77,24 @@ The J48 Decision Tree produced the best overall results (F-Measure: 0,501 on the
 > Recall: 10,16%  
 > F-Measure: 0,165  
 
+(Runtime on large corpus: ~180 Minutes)  
+
 #####Random Forest  
-coming soon...  
+
+While having the weakest overall performance on the small dataset (F-Measure: 0,424), the Random Forest Decision Tree Algorithm actually has the best F-Measure on the large Dataset ( F-Measure: 0,213 ). Even though the performance on large corpora is still rather poor, the Random Forest algorithm is the most promising candidate in terms of performance / runtime ratio.
+
+> **Small Corpus**(n = 2044) 
+> Accuracy: 68,57%  
+> Precision: 50,29%  
+> Recall: 36,69%  
+> F-Measure: 0,424  
+>  
+> **Large Corpus** (n = 84090)  
+> Accuracy: 94,95%  
+> Precision: 43,56%  
+> Recall: 10,16%  
+> F-Measure: 0,213 
+
 
 (Runtime on large corpus: ~70 Minutes)  
 
@@ -86,4 +102,4 @@ coming soon...
 
 ###Conclusions  
 
-As mentioned before, overall performance was extremely poor on the large corpus, which would imply, that no safe conclusions can be drawn, if the examined features are actually useful predictors for word difficulty. 
+As mentioned before, overall performance was extremely poor on the large corpus, which would imply, that no safe conclusions can be drawn, as to whether or not the examined features are actually useful predictors for word difficulty. 

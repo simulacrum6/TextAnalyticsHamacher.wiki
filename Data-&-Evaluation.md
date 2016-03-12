@@ -1,6 +1,5 @@
-##Data  
+##About the Data 
 
-The date used for the experiments were provided by SemEval and defined as follows:  
 > Participants will be presented with a training and a test set. The training set will be composed of 2,237 instances, and the test set of 88,221. The data was collected through a survey, in which 400 annotators were presented with several sentences and asked to select which ones they did not understand the meaning of. The training set is composed by the judgments of 20 distinct annotators over a set of 200 sentences, while the test set is composed by the judgments made over 9,000 sentences by only one annotator. In the training set, a word is considered to be complex if at least one of the 20 annotators judged them so.  [[src](http://alt.qcri.org/semeval2016/task11/index.php?id=participate)]
 
 Take a look at the SemEval's readme or click [here](https://github.com/simulacrum6/TextAnalyticsHamacher/blob/master/de.unidue.langtech.teaching.pp.example/src/main/resources/inputfiles/cwi_training_allannotations.txt) for more information on the data and its formatting convention.  
@@ -13,14 +12,13 @@ In this project both datasets were used in cross validation experiments. The sma
 ##Classification Performance  
 To evaluate the tools's performance, the measures Accuracy, Precision & Recall and F-Measure were calculated on different configurations. In the following, evaluation results will be summarised. The actual data can be accesssed [here](https://onedrive.live.com/redir?resid=972762A705C2340C!61988&authkey=!AEURQ_azk0TaL-k&ithint=file%2cxlsx).  
 
-Generally speaking, classification performance is rather poor. 
+Generally speaking, classification results are rather poor. 
 
- 
-Performance was better on the smaller dataset. This might be in part due to the fact, that it generally contained a larger portion of complex words (26,37%) compared to the larger dataset (4,68%). Probabalistic classifiers might not be the best choice for this setup.
+The performance was better on the smaller dataset, which might be in part due to the fact that the ratio of complex words (26,37%) was larger compared to the bigger test dataset (4,68% complex words). In feature extraction, it is advisable to focus on features exclusively (or at least predominantly) present in complex words.  
 
 
 ####Experiment Setup  
-Both experiments used the same parameter space, to keep them comparable and only differed in the classifier used. The following parameters yielded the best results (parameters were systematically varied to get to this result):  
+Both experiments used identical parameter spaces in order to keep them comparable, only the classifiers were varied. The following experiment parameters yielded the best results:  
 > **ExperimentType**: Cross Validation  
 **Labeling Mode**: Single Label  
 **Feature Mode**: Unit    
@@ -28,11 +26,10 @@ Both experiments used the same parameter space, to keep them comparable and only
 > **Mandatory Preprocessing**: Tokenisation, Lemmatisation, POSTagging, (lookup based) Frequency Tagging  
 > **Features Extracted**: Word Length (in characters), POS, Character NGrams (min:2, max:4)
 
-
 More details on the algorithms can be found in the [[Code]|Code]] Section.  
 Regarding the number of folds, 10 seemed to yield best results while still maintaining a managable runtime.
  
-#####ZeroR
+#####ZeroR (Majority Class Classifier)
 
 As mentionied before, the _ZeroR_ Algorithm has proven to be unuseful in complex word identification. This should come at no surprise, as complex words are less frequently used than non-complex ones. Moreover, no insights can be gained as to which factors influence word difficulty.  
 The results serve as a good example for the potentially misleading nature of classifiers' Accuracy Rating. Despite its acceptable accuracy, _ZeroR_ is entirely unsuited for complex word identification.  
@@ -45,7 +42,7 @@ F-Measure: 0,0
 
 #####Naive Bayes  
 
-Metrics are slightly better for the Naive Bayes classifier. Of all the classifiers, its recall value was the highest (65,01%). It was the only classifier, to actually overestimate the number of complex words, making it the best choice, when trying to find all complex words in a difficult text. Amongst these, there will be, however an overwhelming majority of non-complex words, due to its low precision (13% on the large corpus).
+Metrics are slightly better for the Naive Bayes classifier. Of all the classifiers, its recall value was the highest (65,01%). It was the only classifier, to actually overestimate the number of complex words, making it the best choice, when trying to find all complex words in a difficult text (when the ratio of complex words is relatively high). Amongst these, there will be, however an overwhelming majority of non-complex words, due to its low precision (13% on the large corpus).
 
 > **Small Corpus**(n = 2044)  
 > Accuracy: 54,72%   
@@ -61,9 +58,9 @@ Metrics are slightly better for the Naive Bayes classifier. Of all the classifie
 
 (Runtime on large corpus: ~15 Minutes)
   
-#####J48  
+#####J48  (C4.5 Decision Tree)
 
-The J48 Decision Tree produced the best overall results (F-Measure: 0,501 on the small Corpus). Its runtime is, however, significantly higher than that of Naive Bayes. Especially on the Large corpus, this was a problem, as a single could take multiple hours. Its Precision on the large corpus was surprisingly high (43,56%), compared to the other metrics.
+The J48 Algorithm produced the best overall results (F-Measure: 0,501 on the small Corpus). Its runtime is, however, substantially higher than that of Naive Bayes and the Random Forest . Especially on the Large corpus, this was a problem, as a single could take multiple hours. Its precision on the large corpus was surprisingly high (43,56%), compared to the other metrics.
 
 > **Small Corpus**(n = 2044)  
 > Accuracy: 54,72%  
@@ -81,7 +78,7 @@ The J48 Decision Tree produced the best overall results (F-Measure: 0,501 on the
 
 #####Random Forest  
 
-While having the weakest overall performance on the small dataset (F-Measure: 0,424), the Random Forest Decision Tree Algorithm actually has the best F-Measure on the large Dataset ( F-Measure: 0,213 ). Even though the performance on large corpora is still rather poor, the Random Forest algorithm is the most promising candidate in terms of performance / runtime ratio.
+While having the weakest overall performance on the small dataset (F-Measure: 0,424), the Random Forest Decision Tree Algorithm actually has the best F-Measure on the large Dataset ( F-Measure: 0,213 ). Even though the performance on large corpora is still rather poor, the Random Forest algorithm is the most promising candidate in terms of performance/runtime ratio.
 
 > **Small Corpus**(n = 2044) 
 > Accuracy: 68,57%  
@@ -95,11 +92,10 @@ While having the weakest overall performance on the small dataset (F-Measure: 0,
 > Recall: 10,16%  
 > F-Measure: 0,213 
 
-
 (Runtime on large corpus: ~70 Minutes)  
 
 ***
 
 ###Conclusions  
 
-As mentioned before, overall performance was extremely poor on the large corpus, which would imply, that no safe conclusions can be drawn, as to whether or not the examined features are actually useful predictors for word difficulty. 
+As mentioned before, overall performance was extremely poor on the large corpus, which would imply, that no safe conclusions can be drawn, as to whether or not the examined features are actually useful predictors for word difficulty. (Or rather it is to be assumed that they are not).  

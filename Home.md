@@ -53,8 +53,8 @@ All evaluations boiled down to binary classification. Alternatively, regression 
 
 #####Annotating & Feature Extraction
 
-In its current state, all tokens from the dataset are annotated by all annotators. Afterwards, Feature extractors select single Annotations, pertaining to the corresponding classification unit and use the values of these Annotations to create new features. Since the annotated data is just converted into a feature, time could be saved by simply extracting the data during feature extraction, instead of creating the annotations before.  
-The decision to use _DKPro TC_ was made halfway into the project, when some custom annotators had already been written, which is why the current (suboptimal) approach was implemented. In future projects this should be avoided.   
+In its current state, all tokens from the dataset are annotated by all annotators in the preprocessing pipeline. Afterwards, Feature extractors select single Annotations, pertaining to the corresponding classification unit and use the values of these Annotations to create new features. Since the annotated data is directly converted into a feature, time could be saved by embedding the annotation data extraction in the feature extractor class, instead of creating these annotations beforehand. In this way only the relevant tokens are annotated.  
+_(The decision to use _DKPro TC_ was made halfway into the project, when some custom annotators had already been written, which is why the current (suboptimal) approach was implemented. In future projects this should be avoided.)_  
 
 ###Outlook  
 

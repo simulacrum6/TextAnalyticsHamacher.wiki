@@ -44,7 +44,7 @@ The theoretical foundation for this project was rather weak, as the author has n
  
 ####Code
 
-######Extracted Features
+#####Extracted Features
 Not all of the original measures were scrutinised during the Project. Ambiguity, Etymology, Compound Words and Context in particular could be added to the list of features, taken into account by the project. 
 
 #####Machine Learning Algorithms

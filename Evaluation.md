@@ -13,12 +13,14 @@ In this project both datasets were used in cross validation experiments. The sma
 ##Classification Performance  
 To evaluate the tools's performance, the measures Accuracy, Precision & Recall and F-Measure were calculated on different configurations. In the following, evaluation results will be summarised. The actual data can be accesssed [here](https://onedrive.live.com/redir?resid=972762A705C2340C!61988&authkey=!AEURQ_azk0TaL-k&ithint=file%2cxlsx).  
 
-Generally speaking, classification performance is rather poor.  
+Generally speaking, classification performance is rather poor. 
 
+ 
+Performance was better on the smaller dataset. This might be in part due to the fact, that it generally contained a larger portion of complex words (26,37%) compared to the larger dataset (4,68%). Probabalistic classifiers might not be the best choice for this setup.
 
 
 ####Experiment Setup  
-Both experiments used the same parameter space, to keep them comparable and only differed in the classifier used. The following parameters were used:  
+Both experiments used the same parameter space, to keep them comparable and only differed in the classifier used. The following parameters yielded the best results (parameters were systematically varied to get to this result):  
 > **ExperimentType**: Cross Validation  
 **Labeling Mode**: Single Label  
 **Feature Mode**: Unit    
@@ -28,7 +30,7 @@ Both experiments used the same parameter space, to keep them comparable and only
 
 
 More details on the algorithms can be found in the [[Code]|Code]] Section.  
-Regarding the number of folds, 2 seemed to yield best results. Every increase in folds lowered the quality of performance with diminishing returns.
+Regarding the number of folds, 10 seemed to yield best results while still maintaining a managable runtime.
  
 #####ZeroR
 

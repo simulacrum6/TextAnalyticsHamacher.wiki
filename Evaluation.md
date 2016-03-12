@@ -38,17 +38,17 @@ As mentionied before, the _ZeroR_ Algorithm has proven to be unuseful in complex
 The results serve as a good example for the potentially misleading nature of classifiers' Accuracy Rating. Despite its acceptable accuracy, _ZeroR_ is entirely unsuited for complex word identification.  
 
 ![Confusion Matrix ZeroR](http://i.imgur.com/1r8cZRg.jpg)  
-> Accuracy = 73,60%  
-Precision = 0%   
-Recall = 0%  
-F-Measure = 0,0  
+> Accuracy: 73,60%  
+Precision: 0%   
+Recall: 0%  
+F-Measure: 0,0  
 
 #####Naive Bayes  
 
 Metrics are slightly better for the Naive Bayes classifier. Of all the classifiers, its recall value was the highest (65,01%). It was the only classifier, to actually overestimate the number of complex words, making it the best choice, when trying to find all complex words in a difficult text. Amongst these, there will be, however an overwhelming majority of non-complex words, due to its low precision (13% on the large corpus).
 
-> **Small Corpus**(n = 2044) 
-> Accuracy: 54,72%  
+> **Small Corpus**(n = 2044)  
+> Accuracy: 54,72%   
 > Precision: 37,47%  
 > Recall: 65,01%  
 > F-Measure: 47,54%  
@@ -65,13 +65,13 @@ Metrics are slightly better for the Naive Bayes classifier. Of all the classifie
 
 The J48 Decision Tree produced the best overall results (F-Measure: 0,501 on the small Corpus). Its runtime is, however, significantly higher than that of Naive Bayes. Especially on the Large corpus, this was a problem, as a single could take multiple hours. Its Precision on the large corpus was surprisingly high (43,56%), compared to the other metrics.
 
-> **Small Corpus**(n = 2044) 
+> **Small Corpus**(n = 2044)  
 > Accuracy: 54,72%  
 > Precision: 37,47%  
 > Recall: 65,01%  
 > F-Measure: 0,500  
 >  
-> **Large Corpus** (n = 84090)  
+> **Large Corpus** (n = 84090)   
 > Accuracy: 94,95%  
 > Precision: 43,56%  
 > Recall: 10,16%  
@@ -89,7 +89,7 @@ While having the weakest overall performance on the small dataset (F-Measure: 0,
 > Recall: 36,69%  
 > F-Measure: 0,424  
 >  
-> **Large Corpus** (n = 84090)  
+> **Large Corpus** (n = 84090)    
 > Accuracy: 94,95%  
 > Precision: 43,56%  
 > Recall: 10,16%  

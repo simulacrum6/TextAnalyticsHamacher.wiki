@@ -40,21 +40,21 @@ There are two main areas, which could be improved significantly in the future. C
 
 ####Theoretical Foundation
 
-The theoretical foundation for this project was rather weak, as the author has no background in Linguistics and hardly any research has been conducted in preparation. Relevant Literature regarding Word Complexity and Language Acquisition (particularly Second Language Acquisition) should have been reviewed. Furthermore, common approaches in Computational Linguistics, and the pros and cons of different machine learning algorithms should have been researched more thoroughly.
+The theoretical foundation for this project was rather weak, as the author has no background in Linguistics and only little literature has been reviewed in preparation. Relevant Literature regarding Word Complexity and Language Acquisition (particularly Second Language Acquisition) could have certainly aided the process. Furthermore, common approaches in Computational Linguistics, and the pros and cons of different machine learning algorithms should have been researched more thoroughly.
  
 ####Code
 
 ######Extracted Features
 Not all of the original measures were scrutinised during the Project. Ambiguity, Etymology, Compound Words and Context in particular could be added to the list of features, taken into account by the project. 
 
-######Machine Learning Algorithms
+#####Machine Learning Algorithms
 
-All evaluations boiled down to binary classification. Alternatively, regression models could be considered to estimate word complexity.  
+All evaluation algorithms used in the project are probalistic. Alternatively, regression models and Support Vector Machines could be considered to estimate word complexity.  
 
 #####Annotating & Feature Extraction
 
 In its current state, all tokens from the dataset are annotated by all annotators in the preprocessing pipeline. Afterwards, Feature extractors select single Annotations, pertaining to the corresponding classification unit and use the values of these Annotations to create new features. Since the annotated data is directly converted into a feature, time could be saved by embedding the annotation data extraction in the feature extractor class, instead of creating these annotations beforehand. In this way only the relevant tokens are annotated.  
-_(The decision to use _DKPro TC_ was made halfway into the project, when some custom annotators had already been written, which is why the current (suboptimal) approach was implemented. In future projects this should be avoided.)_  
+_ (The decision to use DKPro TC was made halfway into the project, when some custom annotators had already been written, which is why the current (suboptimal) approach was implemented. In future projects this should be avoided.) _  
 
 ###Outlook  
 

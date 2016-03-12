@@ -17,26 +17,47 @@ In order to achieve this, potential measures (see the [concept]() section for mo
  
 [[Evaluation|Evaluation]]  
 
-[[Code Commentary & Resource Listing|Code]]  
-
-[[Project Report|Project-Report]] 
- + [[Concept|Project-Report#concept]]
- + [[Challenges|Project-Report#challenges]]
- + [[Future Outlook|Project-Report#outlook]]
+[[Code Commentary & Resource Listing|Code]]
 
 -----
+##General Approach  
 
+The following conjectures were used as a foundation for the project:
 
-###Discussion  
++ **Familiarity**: If people are unfamiliar with a word, they might rate is as more complex than a word they know. The familiarity was estimated by a word's frequency of usage. Frequency Counts were mainly retrieved from a list of the 5000 most common words in the english language[[src]](http://www.wordfrequency.info/free.asp).  
++ **Word Length**: The longer a word is, the more likely it may be complex. Word length was measured in characters per word. (Syllables per word were also considered, but due to the inconsistent results of the Syllable Count Annotator, Syllables were disregarded later on).
++ **Etymological Background**: Words with their roots in other language famillies were suspected to be more likely higher in complexity (,e.g. Apotheosis, Greek). This was testd indirectly by using character ngrams. If etymology is a determining factor for word difficulty, ngrams exclusive to other language families should be good predictors for the word difficulty.
++ **Compund Word**: Coumpound words could potentially be more complex than non-compund words. Unfortunately, this aspect was not tested in this project. 
++ **Ambiguity**: The more meanings a word has, the more likely, it might challenge readers. Unfortunately, this aspect was not tested in this project. 
++ **Context**: The words surrounding a given word can alter its meaning and might contribute to the difficulty of the word. Unfortunately, this aspect was not tested in this project. 
++ **Affixes**: Certain pre- and suffixes occur only in certain fields (i.e. Medicine) and might challenge a reader. THis aspect was examined, by looking at character n-grams for each word.
 
-#######Future Improvements  
+These assumptions were generated mostly by using intuition and are not founded in empirical findings or language theory.
 
-There are three main areas, which could be improved significantly in the future. Chief amongst them the Project's **Theoretical Foundation**, **Methods for Complex Word Identification** and (self written) **Code**.  
+-----
+##Discussion  
 
-+ More Research (SLA, Linguistics, LA in children, ML, similar projects & best practices) -> Better complexity prediction
-+ Realise all original Measures (Context& Ambiguity missing)
-+ Appropriate Classifiers / Regression Models, what are differences, which are good for tasks like this?
-+ Change specific preprocessing to feature extraction. Improves performance significantly. (Selection of individual Annotations hampers performance.)
+###Future Improvements  
+
+There are two main areas, which could be improved significantly in the future. Chief amongst them the Project's **Theoretical Foundation** and (self written) **Code/Methods**.  
+
+####Theoretical Foundation
+
+The theoretical foundation for this project was rather weak, as the author has no background in Linguistics and hardly any research has been conducted in preparation. Relevant Literature regarding Word Complexity and Language Acquisition (particularly Second Language Acquisition) should have been reviewed. Furthermore, common approaches in Computational Linguistics, and the pros and cons of different machine learning algorithms should have been researched more thoroughly.
+ 
+####Code
+
+######Extracted Features
+Not all of the original measures were scrutinised during the Project. Ambiguity, Etymology, Compound Words and Context in particular could be added to the list of features, taken into account by the project. 
+
+######Machine Learning Algorithms
+
+All evaluations boiled down to binary classification. Alternatively, regression models could be considered to estimate word complexity.  
+
+#####Annotating & Feature Extraction
+
+In its current state, all tokens from the dataset are annotated by all annotators. Afterwards, Feature extractors select single Annotations, pertaining to the corresponding classification unit and use the values of these Annotations to create new features. Since the annotated data is just converted into a feature, time could be saved by simply extracting the data during feature extraction, instead of creating the annotations before.  
+The decision to use _DKPro TC_ was made halfway into the project, when some custom annotators had already been written, which is why the current (suboptimal) approach was implemented. In future projects this should be avoided.   
 
 ###Outlook  
 

@@ -16,7 +16,7 @@ If you are interested, what exactly these measures are, click here [[coming soon
  
 [[Evaluation|Evaluation]]  
 
-[[Code Explanation|]]  
+[[Code Commentary & Resource Listing|Code]]  
 
 [[Project Report|Project-Report]] 
  + [[Concept|Project-Report#concept]]
